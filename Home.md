@@ -20,3 +20,11 @@ It leverage the simplicity of the python language and try to solve the problem b
 - [ ] (commands) - Transpile your python smart-contract into DVM-BASIC
 
 I would also like to provide some interesting features
+
+- [ ] Provide templates for the different community standard (both in DVM-BASIC and Python)
+- [ ] Standard library: Provide some sort of standard library of function that can be use into s smart-contract, the list below show some of my idea, and could / must be augmented
+  - **Arrays functions**: A series of function that allow one to create and manipulate "arrays" in an efficient way.
+  - **fix point arithmetic**: Since we can only manipulate integer, a lot of computation must be done using fixed point arithmetic. Not hard, but definitly tiresome
+  - **Miscaleous**: Here might be **your** idea
+
+- [ ] Dispenser: A NFT Collection minter to properly generate NFT collections with thousands of files
